@@ -1,0 +1,3 @@
+Deleting a form is extremely easy.  Simply head to your Admin CP and visit the "Applications" tab.  On the left-hand menu you will find under "Simple Forms", "Display Simple Forms".  From there you can click on the red "X" next to each form you wish to delete from your XenForo installation.
+
+> Removing your form from XenForo does not remove all links you've added in various places within your XenForo installation. You will have to manually remove those links.
