@@ -1,4 +1,4 @@
-Welcome to the Simple Forms Wiki
+## Welcome to the Simple Forms Wiki
 
 This is a port of the original Wiki, minus images and references to the license key options.
 
